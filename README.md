@@ -40,6 +40,7 @@ An Awwwards-quality interactive developer portfolio and workflow automation show
 **[👉 Click here to visit the live site](https://bison-portfolio.vercel.app/)**
 <p align="center">
   <a href="https://bison-portfolio.vercel.app/">
-    <img width="959" height="508" alt="bison.automates landing preview" src="https://github.com/user-attachments/assets/3493cbc1-6756-4a74-843a-247227e14bba" />
+    <img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/30b4238c-2b6b-4eb4-a8ef-cc87e2b9b225" />
   </a>
 </p>
+
