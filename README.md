@@ -34,3 +34,12 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+An Awwwards-quality interactive developer portfolio and workflow automation showcase. Built using Next.js 14, React, Tailwind CSS, Framer Motion, and GSAP. It features an immersive 3D train window horizontal storytelling experience and a live, self-contained Gemini-powered AI chatbot assistant.
+### 🌐 Live Link
+**[👉 Click here to visit the live site](https://bison-portfolio.vercel.app/)**
+<p align="center">
+  <a href="https://bison-portfolio.vercel.app/">
+    <img width="959" height="508" alt="bison.automates landing preview" src="https://github.com/user-attachments/assets/3493cbc1-6756-4a74-843a-247227e14bba" />
+  </a>
+</p>
