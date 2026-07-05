@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Outfit } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -28,6 +29,7 @@ export default function RootLayout({
     <html lang="en" className={`${plusJakartaSans.variable} ${outfit.variable} dark`}>
       <body className="bg-black text-white antialiased selection:bg-white selection:text-black">
         {children}
+        <Analytics />
       </body>
     </html>
   );
