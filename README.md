@@ -1,46 +1,82 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Thanuj Kumar | Personal Portfolio Website 🚀
 
-## Getting Started
+A modern, high-performance, and visually stunning developer portfolio website built using **Next.js**, **TypeScript**, and **Tailwind CSS**. This website serves as the central hub for my project showcases, technical skills, achievements, and professional contacts.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🛠️ Tech Stack & Architecture
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router, React 19)
+- **Language:** [TypeScript](https://www.typescriptlang.org/) for robust static typing and code reliability.
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) for fluid, responsive layouts and modern typography.
+- **Animations:** Custom CSS and Tailwind utilities for micro-interactions and transitions.
+- **Icons:** [Lucide React](https://lucide.dev/) for clean, lightweight SVG icons.
+- **Deployment:** [Vercel](https://vercel.com/) for serverless global hosting with edge caching.
+
+---
+
+## ✨ Features
+
+- **Responsive Design:** Fully optimized for mobile, tablet, and desktop screens.
+- **Dynamic Project Showcases:** Highly readable layout displaying key features, repositories, and stack details for projects.
+- **Interactive Tech Stack Grid:** Categorized skill badges representing languages, libraries, data engineering tools, and databases.
+- **Integrated Resume Viewer:** Clean download links and view pathways for my LaTeX-compiled resume.
+- **Contact Channels:** Built-in form and direct integration with email and LinkedIn networks.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+You need [Node.js](https://nodejs.org/) (version 18 or higher) and [npm](https://www.npmjs.com/) installed on your machine.
+
+### Installation
+
+1. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/ThanujMaligi/bison-portfolio-next.git
+   cd bison-portfolio-next
+   ```
+
+2. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Configure Environment Variables:**
+   Create a `.env.local` file in the root directory:
+   ```env
+   NEXT_PUBLIC_EMAIL=maligithanuj@gmail.com
+   NEXT_PUBLIC_LINKEDIN=https://www.linkedin.com/in/thanuj-kumar-maligi-8882b2288
+   ```
+
+4. **Run the Development Server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+---
+
+## 🏗️ Folder Structure
+
+```
+├── public/          # Static assets (images, pdfs)
+├── src/
+│   ├── app/         # Next.js App Router (layout, page.tsx, routing)
+│   ├── components/  # Reusable UI components (header, footer, projects, skills)
+│   └── styles/      # Tailwind custom configurations and index.css
+├── package.json     # Node.js project configuration
+└── tsconfig.json    # TypeScript compiler configuration
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🌐 Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To deploy this site automatically on **Vercel**:
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-An Awwwards-quality interactive developer portfolio and workflow automation showcase. Built using Next.js 14, React, Tailwind CSS, Framer Motion, and GSAP. It features an immersive 3D train window horizontal storytelling experience and a live, self-contained Gemini-powered AI chatbot assistant.
-### 🌐 Live Link
-**[👉 Click here to visit the live site](https://bison-portfolio.vercel.app/)**
-<p align="center">
-  <a href="https://bison-portfolio.vercel.app/">
-    <img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/30b4238c-2b6b-4eb4-a8ef-cc87e2b9b225" />
-  </a>
-</p>
-
+1. Push your changes to your GitHub fork.
+2. Link the repository to your Vercel Dashboard.
+3. Vercel will auto-detect Next.js, run `npm run build`, and deploy the production bundle.
